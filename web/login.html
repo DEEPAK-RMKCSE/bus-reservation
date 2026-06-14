@@ -1,0 +1,27 @@
+<div class="page active" id="page-login">
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-logo">SwiftBus</div>
+      <div class="auth-sub">India's fastest bus reservation platform</div>
+      <h2>Welcome back</h2>
+      <p style="color:#888;font-size:.85rem;margin-bottom:24px;">Sign in to your account</p>
+      <div id="loginAlert"></div>
+      <div class="form-stack">
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="loginEmail" placeholder="you@example.com"/>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="••••••••"/>
+        </div>
+        <button class="btn btn-primary btn-lg" onclick="handleLogin()" style="width:100%;justify-content:center;">
+          Sign In →
+        </button>
+      </div>
+      <div class="auth-switch">
+        Don't have an account? <a onclick="showPage('register')">Create one</a>
+      </div>
+    </div>
+  </div>
+</div>
